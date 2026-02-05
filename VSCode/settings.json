@@ -1,0 +1,257 @@
+{
+  "window.commandCenter": true,
+  "workbench.editor.openPositioning": "left",
+  "workbench.colorTheme": "Default Light+",
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.orientation": "vertical",
+  "workbench.colorCustomizations": {
+    "button.background": "#dda0dd",
+    "statusBar.background": "#dda0dd",
+    "list.activeSelectionBackground": "#cccedb",
+    "list.activeSelectionForeground": "#000000",
+    "sideBar.border": "#cccedb",
+    "sideBarSectionHeader.foreground": "#000000",
+    "tab.border": "#cccedb",
+    "[Default Light+]": {
+      "editorBracketHighlight.foreground1": "#000000",
+      "editorBracketHighlight.foreground2": "#000000",
+      "editorBracketHighlight.foreground3": "#000000",
+      "editorBracketHighlight.foreground4": "#000000",
+      "editorBracketHighlight.foreground5": "#000000",
+      "editorBracketHighlight.foreground6": "#000000"
+    }
+  },
+  "[csharp]": {
+    "editor.semanticHighlighting.enabled": false
+  },
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "keyword",
+          "storage.modifier.readonly.cs",
+          "storage.modifier.public.cs",
+          "storage.modifier.async.cs",
+          "keyword.other.directive.using.cs",
+          "keyword.control.context.using.cs",
+          "storage.type.namespace.cs",
+          "storage.modifier.private.cs",
+          "storage.modifier.const.cs",
+          "storage.type.class.cs",
+          "storage.type.var.cs",
+          "constant.language.null.cs",
+          "keyword.control.import.python"
+        ],
+        "settings": {
+          "foreground": "#0000FF"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.type.class",
+          "entity.name.type.cs",
+          "meta.tag.cs"
+        ],
+        "settings": {
+          "foreground": "#469bb5"
+        }
+      },
+      {
+        "scope": ["comment", "punctuation.definition.comment.cs"],
+        "settings": {
+          "foreground": "#008000"
+        }
+      },
+      {
+        "scope": ["keyword.operator.expression.await.cs", "keyword.control"],
+        "settings": {
+          "foreground": "#9808ca"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.function.cs",
+          "punctuation.definition.string.begin.cs",
+          "punctuation.definition.string.end.cs"
+        ],
+        "settings": {
+          "foreground": "#4d3713"
+        }
+      },
+      {
+        "scope": ["string.quoted.double.cs"],
+        "settings": {
+          "foreground": "#a31515"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.variable.parameter.cs",
+          "entity.name.variable.local.cs"
+        ],
+        "settings": {
+          "foreground": "#1f377f"
+        }
+      },
+      {
+        "scope": [
+          "variable",
+          "entity.name.namespace",
+          "entity.name.type.namespace.cs",
+          "string.unquoted.preprocessor.message.cs",
+          "entity.name.variable.field.cs",
+          "keyword.operator.comparison.cs",
+          "keyword.operator.assignment.cs",
+          "constant.numeric.decimal.cs",
+          "variable.other.readwrite.cs",
+          "meta.preprocessor.cs",
+          "entity.name.variable.local.cs",
+          "variable.other.object.property.cs",
+          "variable.other.object.cs",
+          "constant.numeric"
+        ],
+        "settings": {
+          "foreground": "#000000"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.function.preprocessor",
+          "entity.name.tag.localname.cs",
+          "punctuation.definition.tag.cs",
+          "punctuation.separator.hash.cs",
+          "keyword.preprocessor.region.cs",
+          "keyword.preprocessor.endregion.cs",
+          "entity.other.attribute-name.localname.cs",
+          "punctuation.definition.comment.cs"
+        ],
+        "settings": {
+          "foreground": "#808080"
+        }
+      }
+    ]
+  },
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true,
+    "**/.vs": true
+  },
+  "material-icon-theme.folders.theme": "classic",
+  "editor.occurrencesHighlight": "off",
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "workbench.iconTheme": "material-icon-theme",
+  "explorer.autoReveal": false,
+  "explorer.openEditors.visible": 1,
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "accessibility.signals.chatEditModifiedFile": {
+    "sound": "off"
+  },
+  "accessibility.signals.chatRequestSent": {
+    "sound": "off"
+  },
+  "accessibility.signals.chatResponseReceived": {
+    "sound": "off"
+  },
+  "accessibility.signals.clear": {
+    "sound": "off"
+  },
+  "accessibility.signals.codeActionApplied": {
+    "sound": "off"
+  },
+  "accessibility.signals.codeActionTriggered": {
+    "sound": "off"
+  },
+  "accessibility.signals.diffLineDeleted": {
+    "sound": "off"
+  },
+  "accessibility.signals.diffLineInserted": {
+    "sound": "off"
+  },
+  "accessibility.signals.diffLineModified": {
+    "sound": "off"
+  },
+  "accessibility.signals.editsKept": {
+    "sound": "off"
+  },
+  "accessibility.signals.editsUndone": {
+    "sound": "off"
+  },
+  "accessibility.signals.lineHasBreakpoint": {
+    "sound": "off"
+  },
+  "accessibility.signals.lineHasError": {
+    "sound": "off"
+  },
+  "accessibility.signals.lineHasFoldedArea": {
+    "sound": "off"
+  },
+  "accessibility.signals.lineHasInlineSuggestion": {
+    "sound": "off"
+  },
+  "accessibility.signals.lineHasWarning": {
+    "sound": "off"
+  },
+  "accessibility.signals.noInlayHints": {
+    "sound": "off"
+  },
+  "accessibility.signals.notebookCellCompleted": {
+    "sound": "off"
+  },
+  "accessibility.signals.notebookCellFailed": {
+    "sound": "off"
+  },
+  "accessibility.signals.onDebugBreak": {
+    "sound": "off"
+  },
+  "accessibility.signals.positionHasError": {
+    "sound": "off"
+  },
+  "accessibility.signals.positionHasWarning": {
+    "sound": "off"
+  },
+  "accessibility.signals.progress": {
+    "sound": "off"
+  },
+  "accessibility.signals.taskCompleted": {
+    "sound": "off"
+  },
+  "accessibility.signals.taskFailed": {
+    "sound": "off"
+  },
+  "accessibility.signals.terminalBell": {
+    "sound": "off"
+  },
+  "accessibility.signals.terminalCommandFailed": {
+    "sound": "off"
+  },
+  "accessibility.signals.terminalCommandSucceeded": {
+    "sound": "off"
+  },
+  "accessibility.signals.terminalQuickFix": {
+    "sound": "off"
+  },
+  "accessibility.signals.voiceRecordingStarted": {
+    "sound": "off"
+  },
+  "accessibility.signals.voiceRecordingStopped": {
+    "sound": "off"
+  },
+  "security.workspace.trust.enabled": true,
+  "[powershell]": {
+    "editor.defaultFormatter": "ms-vscode.powershell"
+  },
+  "vssolution.lineEndings": "crlf",
+  "plantuml.server": "http://localhost:10080",
+  "plantuml.render": "PlantUMLServer",
+  "color-highlight.markRuler": false,
+  "cursor.cpp.disabledLanguages": [],
+  "githubPullRequests.fileListLayout": "tree",
+  "python.createEnvironment.trigger": "off",
+  "git.openRepositoryInParentFolders": "never"
+}
